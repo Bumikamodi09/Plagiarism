@@ -1,4 +1,4 @@
-# CodeCheck - Flask Code Similarity Analyzer with Random Forest
+# Code Similarity Analyzer with Random Forest
 
 A beginner-friendly Flask application that compares two Python programs and uses a Random Forest classifier to estimate whether the pair is similar.
 
