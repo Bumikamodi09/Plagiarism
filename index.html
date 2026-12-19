@@ -79,45 +79,12 @@
                 <div class="verdict-content">
                     <span class="verdict-label">RESULT</span>
                     <h3 class="{{ verdict_class }}">{{ verdict }}</h3>
-                    <p>This score shows how similar the two submitted programs are according to the comparison methods used.</p>
                 </div>
             </div>
-
-            <div class="metric-grid">
-                <div class="metric-card">
-                    <div class="metric-top"><span>Token similarity</span><strong>{{ results.token }}%</strong></div>
-                    <div class="bar"><span style="width: {{ results.token }}%"></span></div>
-                    <p>Compares code tokens while reducing the effect of renamed identifiers.</p>
-                </div>
-                <div class="metric-card">
-                    <div class="metric-top"><span>AST structure similarity</span><strong>{{ results.structure }}%</strong></div>
-                    <div class="bar purple"><span style="width: {{ results.structure }}%"></span></div>
-                    <p>Compares the types and frequency of syntax-tree nodes.</p>
-                </div>
-                <div class="metric-card ml-metric">
-                    <div class="metric-top"><span>Random Forest prediction</span><strong>{{ results.ml_score }}%</strong></div>
-                    <div class="bar green"><span style="width: {{ results.ml_score }}%"></span></div>
-                    <p>Model probability for the “similar” class, based on four comparison features.</p>
-                </div>
-            </div>
-
-            <div class="notice">
-                <strong>Important:</strong> This is an educational ML prototype. Its Random Forest is trained on labelled, synthetic example pairs included in the project. It is not trained on a large real-world plagiarism dataset. Similarity is not proof of plagiarism; validate the model with a larger human-labelled dataset before relying on its predictions.
-            </div>
+            
         </section>
         {% endif %}
 
-        <section class="how-it-works">
-            <div class="eyebrow">HOW IT WORKS</div>
-            <h2>How the analysis works</h2>
-            <div class="how-grid">
-                <article><span class="step">01</span><h3>Token comparison</h3><p>Python code is split into tokens. Variable names and literal values are generalized before comparing token sets.</p></article>
-                <article><span class="step">02</span><h3>AST comparison</h3><p>Python's Abstract Syntax Tree is created and its node-type counts are compared using cosine similarity.</p></article>
-                <article><span class="step">03</span><h3>Random Forest</h3><p>A trained classifier uses token similarity, AST similarity, token-sequence similarity, and code-length ratio to estimate whether the pair is similar.</p></article>
-            </div>
-        </section>
-
-        <footer>CodeCheck · Built with Python, Flask, scikit-learn and Random Forest</footer>
     </main>
 
     <script>
