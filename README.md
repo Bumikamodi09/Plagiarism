@@ -1,4 +1,4 @@
-# Code Similarity Analyzer with Random Forest
+# Code Similarity Analysis with Machine Learning
 
 A beginner-friendly Flask application that compares two Python programs and uses a Random Forest classifier to estimate whether the pair is similar.
 
