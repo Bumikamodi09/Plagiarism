@@ -65,21 +65,14 @@ h2 { font-size: 25px; margin: 8px 0 0; letter-spacing: -.6px; }
 .verdict-content h3 { margin: 7px 0; font-size: 23px; }
 .verdict-content p, .metric-card p { color: var(--muted); font-size: 13px; line-height: 1.6; margin-bottom: 0; }
 .high { color: #c24135; } .moderate { color: #b7791f; } .some { color: #6d58c8; } .low { color: #16804b; }
-.metric-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; padding: 25px 0; }
-.metric-top { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 12px; }
 .metric-top strong { color: var(--blue); }
-.bar { height: 8px; background: #edf0f6; border-radius: 10px; overflow: hidden; }
 .bar span { display: block; height: 100%; background: var(--blue); border-radius: 10px; }
 .bar.purple span { background: var(--purple); }
-.notice { padding: 14px 16px; border-radius: 10px; background: #f4f6fb; color: #667188; font-size: 12px; line-height: 1.6; }
 .notice strong { color: var(--ink); }
-.how-it-works { padding: 10px 0 55px; }
-.how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 24px; }
 .how-grid article { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
-.step { color: var(--blue); font-size: 11px; font-weight: 850; }
 .how-grid h3 { font-size: 16px; margin: 12px 0 8px; }
 .how-grid p { color: var(--muted); font-size: 12px; line-height: 1.7; margin: 0; }
-footer { border-top: 1px solid var(--line); padding: 23px 0 30px; text-align: center; color: var(--muted); font-size: 11px; }
+
 @media (max-width: 720px) {
     .editor-grid, .metric-grid, .how-grid { grid-template-columns: 1fr; }
     .hero { padding-top: 42px; }
@@ -91,4 +84,3 @@ footer { border-top: 1px solid var(--line); padding: 23px 0 30px; text-align: ce
 }
 
 .bar.green span { background: #15966b; }
-.ml-metric { grid-column: 1 / -1; }
